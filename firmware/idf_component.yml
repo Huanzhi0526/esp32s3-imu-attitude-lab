@@ -1,0 +1,9 @@
+## ESP-IDF Component Manager Manifest
+## Reuses battle-tested community I2C & MPU6050 register drivers from esp-idf-lib
+dependencies:
+  idf:
+    version: ">=5.1.0"
+  esp-idf-lib/i2cdev:
+    version: "*"
+  esp-idf-lib/mpu6050:
+    version: "*"
